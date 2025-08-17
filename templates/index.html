@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone & Cup Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Detect Phones and Cups</h1>
+        <form method="post" action="{{ url_for('predict') }}" enctype="multipart/form-data">
+            <input type="file" name="file" accept=".png, .jpg, .jpeg" required>
+            <button type="submit">Upload and Detect</button>
+        </form>
+        {% if error %}
+            <p class="error">{{ error }}</p>
+        {% endif %}
+    </div>
+</body>
+</html>

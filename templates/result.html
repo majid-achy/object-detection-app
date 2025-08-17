@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detection Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Detection Results</h1>
+        <div class="results">
+            <div class="image-container">
+                <h2>Original Image</h2>
+                <img src="{{ original_image }}" alt="Original Image">
+            </div>
+            <div class="image-container">
+                <h2>Detected Image</h2>
+                <img src="{{ result_image }}" alt="Detected Image">
+            </div>
+        </div>
+        <a href="{{ url_for('index') }}" class="back-link">Go Back</a>
+    </div>
+</body>
+</html>
